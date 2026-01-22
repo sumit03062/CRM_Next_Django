@@ -1,0 +1,3 @@
+"""
+AI app initialization
+"""

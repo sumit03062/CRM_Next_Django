@@ -1,0 +1,3 @@
+"""
+CRM app initialization
+"""
