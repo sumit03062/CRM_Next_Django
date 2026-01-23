@@ -47,9 +47,8 @@ export function PublicRoute({ children }: { children: React.ReactNode }) {
     )
   }
 
-  if (isAuthenticated) {
-    return null
-  }
+  // Allow unauthenticated users to see the page
+  // Authenticated users will be redirected to dashboard via useEffect
 
   return <>{children}</>
 }

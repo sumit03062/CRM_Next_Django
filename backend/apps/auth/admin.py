@@ -13,6 +13,7 @@ class UserAdmin(BaseUserAdmin):
     list_filter = ('role', 'is_active', 'created_at')
     search_fields = ('email', 'first_name', 'last_name')
     ordering = ('-created_at',)
+    filter_horizontal = ()
     
     fieldsets = (
         (None, {'fields': ('email', 'password')}),

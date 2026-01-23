@@ -2,8 +2,6 @@
 
 import { useQuery } from '@tanstack/react-query'
 import { apiClient } from '@/lib/api-client'
-import { DashboardLayout } from '@/components/layout/dashboard-layout'
-import { ProtectedRoute } from '@/components/auth/protected-route'
 import Link from 'next/link'
 import { formatDate } from '@/utils/helpers'
 
@@ -68,11 +66,5 @@ function CustomersContent() {
 }
 
 export default function CustomersPage() {
-  return (
-    <ProtectedRoute>
-      <DashboardLayout>
-        <CustomersContent />
-      </DashboardLayout>
-    </ProtectedRoute>
-  )
+  return <CustomersContent />
 }

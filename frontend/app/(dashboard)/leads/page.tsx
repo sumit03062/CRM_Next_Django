@@ -3,8 +3,6 @@
 import { useState } from 'react'
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query'
 import { apiClient } from '@/lib/api-client'
-import { DashboardLayout } from '@/components/layout/dashboard-layout'
-import { ProtectedRoute } from '@/components/auth/protected-route'
 import Link from 'next/link'
 import { formatDate, getPriorityColor, getStatusColor } from '@/utils/helpers'
 
@@ -230,11 +228,5 @@ function CreateLeadForm({ onSubmit, onClose }: { onSubmit: (data: any) => void; 
 }
 
 export default function LeadsPage() {
-  return (
-    <ProtectedRoute>
-      <DashboardLayout>
-        <LeadsContent />
-      </DashboardLayout>
-    </ProtectedRoute>
-  )
+  return <LeadsContent />
 }

@@ -36,6 +36,7 @@ INSTALLED_APPS = [
     'django_extensions',
     
     # Apps
+    'apps.auth',
     'apps.crm',
     'apps.ai',
     'apps.reports',

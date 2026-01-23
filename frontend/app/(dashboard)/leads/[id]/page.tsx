@@ -2,8 +2,6 @@
 
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query'
 import { apiClient } from '@/lib/api-client'
-import { DashboardLayout } from '@/components/layout/dashboard-layout'
-import { ProtectedRoute } from '@/components/auth/protected-route'
 import { useParams, useRouter } from 'next/navigation'
 import { formatDate, formatCurrency } from '@/utils/helpers'
 import { useState } from 'react'
@@ -216,11 +214,5 @@ function LeadDetailContent() {
 }
 
 export default function LeadDetailPage() {
-  return (
-    <ProtectedRoute>
-      <DashboardLayout>
-        <LeadDetailContent />
-      </DashboardLayout>
-    </ProtectedRoute>
-  )
+  return <LeadDetailContent />
 }

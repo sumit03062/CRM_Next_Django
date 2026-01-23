@@ -2,8 +2,6 @@
 
 import { useQuery } from '@tanstack/react-query'
 import { apiClient } from '@/lib/api-client'
-import { DashboardLayout } from '@/components/layout/dashboard-layout'
-import { ProtectedRoute } from '@/components/auth/protected-route'
 import { formatCurrency } from '@/utils/helpers'
 
 function DealsContent() {
@@ -84,11 +82,5 @@ function DealsContent() {
 }
 
 export default function DealsPage() {
-  return (
-    <ProtectedRoute>
-      <DashboardLayout>
-        <DealsContent />
-      </DashboardLayout>
-    </ProtectedRoute>
-  )
+  return <DealsContent />
 }
